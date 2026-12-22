@@ -1,9 +1,9 @@
 {
   "versionName": "1.0.4",
-  "versionCode": 245,
-  "releaseNotes": "• 调整窗口左上角留白，侧栏展开和收起时，红绿灯、开关、箭头与标题水平对齐。\n• 委托人菜单只在个人同名时显示身份证后四位，不再显示手机号尾号。\n• 案卷工具跟随当前标签切换。时间线添加节点和待办，基本信息办理程序衔接，文件页制作文书。\n• 机构委托人和法人参与人默认支持企业联想，可在「更多 → 模板与偏好 → 录入」关闭。\n• 直装版新增「鱼律 → 检查更新…」，下载时核对安装盘摘要和开发者签名。",
-  "dmgUrl": "https://github.com/zy5120/YuLaw-Mac-Releases/releases/download/v1.0.4-245/YuLaw-Mac-1.0.4-245.dmg",
-  "size": 14796910,
-  "sha256": "13572ff943c53b8386b14df6714985f5f13fc9ddd0bc98b0481800954e313f7a",
+  "versionCode": 246,
+  "releaseNotes": "• 修复 Mac 版「限高与失信」选择「自动查询」却仍要求手动完成验证的问题。\n• 自动查询现在与移动端一致：先复用本窗口仍有效的验证会话，否则自动识别官方滑块验证；识别失败时保留官方验证页面并转为手动完成。",
+  "dmgUrl": "https://github.com/zy5120/YuLaw-Mac-Releases/releases/download/v1.0.4-246/YuLaw-Mac-1.0.4-246.dmg",
+  "size": 14778351,
+  "sha256": "1df7fde72b40141c2c9fef88b99023bdc123d9f9c72c00c281d3eb1f095acc09",
   "minimumSystemVersion": "14.0"
 }
