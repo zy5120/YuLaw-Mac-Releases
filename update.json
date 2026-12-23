@@ -1,9 +1,9 @@
 {
   "versionName": "1.0.4",
-  "versionCode": 246,
-  "releaseNotes": "• 修复 Mac 版「限高与失信」选择「自动查询」却仍要求手动完成验证的问题。\n• 自动查询现在与移动端一致：先复用本窗口仍有效的验证会话，否则自动识别官方滑块验证；识别失败时保留官方验证页面并转为手动完成。",
-  "dmgUrl": "https://github.com/zy5120/YuLaw-Mac-Releases/releases/download/v1.0.4-246/YuLaw-Mac-1.0.4-246.dmg",
-  "size": 14778351,
-  "sha256": "1df7fde72b40141c2c9fef88b99023bdc123d9f9c72c00c281d3eb1f095acc09",
+  "versionCode": 248,
+  "releaseNotes": "• 修复 iCloud 自动检查时可能跳回首页、关闭编辑窗口的问题。切回鱼律或短暂断网重连后，可继续当前工作。\n• 编辑期间照常同步。点「保存」时，改过的字段采用 Mac 本次输入，没改的字段保留已同步的内容。\n• 修复同步新增记录时，列表默认选中的案件、待办或委托人可能跳到另一条的问题。\n• 直装版从 248 起可在后台下载并验证新版。左下角版本号旁出现「更新」后，点开查看说明，选择「安装并重新打开」。旧版本升到 248 仍需手动安装一次。",
+  "dmgUrl": "https://github.com/zy5120/YuLaw-Mac-Releases/releases/download/v1.0.4-248/YuLaw-Mac-1.0.4-248.dmg",
+  "size": 15801325,
+  "sha256": "84790e019cb4483ebd8a821db61750a4e6e721bddaf39a7dff6f4cbb0f34df74",
   "minimumSystemVersion": "14.0"
 }
