@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>鱼律 Mac</title><sparkle:bundleIdentifier>zhu.yulv.app</sparkle:bundleIdentifier><item><title>鱼律 Mac 1.0.4（248）</title><sparkle:version>248</sparkle:version><sparkle:shortVersionString>1.0.4</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="plain-text">• 修复 iCloud 自动检查时可能跳回首页、关闭编辑窗口的问题。切回鱼律或短暂断网重连后，可继续当前工作。
+• 编辑期间照常同步。点「保存」时，改过的字段采用 Mac 本次输入，没改的字段保留已同步的内容。
+• 修复同步新增记录时，列表默认选中的案件、待办或委托人可能跳到另一条的问题。
+• 直装版从 248 起可在后台下载并验证新版。左下角版本号旁出现「更新」后，点开查看说明，选择「安装并重新打开」。旧版本升到 248 仍需手动安装一次。</description><enclosure url="https://github.com/zy5120/YuLaw-Mac-Releases/releases/download/v1.0.4-248/YuLaw-Mac-1.0.4-248.dmg" length="15801325" type="application/octet-stream" sparkle:edSignature="mfwinhuYp6MTKbYj242vSbM0NmFdxPY0DXKV7H7CKhmsXCVT540dkw4Wk12NlUj7SYB93fgF2q8Abbg99+jKDw=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: whe3JL1XX45D5ymR0lcfXqVA5v7hGnSu9hQHb8nF3DG8UYSymOLXTsB0jLw0aBj3mmncimWGRAczgprmGywMDQ==
+length: 1663
+-->
